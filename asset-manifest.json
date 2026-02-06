@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/myPortfolio/static/css/main.fc6212b1.css",
+    "main.js": "/myPortfolio/static/js/main.6b6cc89f.js",
+    "static/js/453.107bb55c.chunk.js": "/myPortfolio/static/js/453.107bb55c.chunk.js",
+    "static/media/profile.pic.jpeg": "/myPortfolio/static/media/profile.pic.71008cfda8a842c79b6b.jpeg",
+    "static/media/spa_salon_website.jpg": "/myPortfolio/static/media/spa_salon_website.619aa7b4bae84319aaa4.jpg",
+    "static/media/profile.pic2.jpeg": "/myPortfolio/static/media/profile.pic2.ab1fe64f987de08dba26.jpeg",
+    "static/media/api.jpg": "/myPortfolio/static/media/api.cfe9af4725653e066bba.jpg",
+    "static/media/portfolio _website.png": "/myPortfolio/static/media/portfolio _website.65f54e4a4debe11db0a7.png",
+    "static/media/safaris _website.jpg": "/myPortfolio/static/media/safaris _website.cc95c70efcd1a59e2ab8.jpg",
+    "static/media/school _website.png": "/myPortfolio/static/media/school _website.1b901f4b14ce03f91666.png",
+    "index.html": "/myPortfolio/index.html",
+    "main.fc6212b1.css.map": "/myPortfolio/static/css/main.fc6212b1.css.map",
+    "main.6b6cc89f.js.map": "/myPortfolio/static/js/main.6b6cc89f.js.map",
+    "453.107bb55c.chunk.js.map": "/myPortfolio/static/js/453.107bb55c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fc6212b1.css",
+    "static/js/main.6b6cc89f.js"
+  ]
+}
